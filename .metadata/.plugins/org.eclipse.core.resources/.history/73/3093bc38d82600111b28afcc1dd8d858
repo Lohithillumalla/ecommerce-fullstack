@@ -1,0 +1,18 @@
+@Autowired
+private ProductService service;
+
+@GetMapping("/user/products")
+public List<Product> getProducts() {
+    return service.getAllProducts();
+}
+
+@PostMapping("/admin/products")
+public Product addProduct(@RequestBody Product p) {
+    return service.addProduct(p);
+}
+
+@DeleteMapping("/admin/products/{id}")
+public String deleteProduct(@PathVariable Long id) {
+    service.deleteProduct(id);
+    return "Deleted";
+}

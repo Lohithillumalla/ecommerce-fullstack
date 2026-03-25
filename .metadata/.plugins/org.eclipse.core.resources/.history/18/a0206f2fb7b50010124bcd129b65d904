@@ -1,0 +1,12 @@
+package com.Selenium_practice;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+import io.github.bonigarcia.wdm.webdriver.WebDriverBrowser;
+
+public class TestWebDriver {
+	public static void main()
+	{
+		
+	}
+
+}

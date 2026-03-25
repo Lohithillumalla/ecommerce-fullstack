@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Dependency_Injection_By_Using_Setters/src/main/java/com/files/CustomerConfig.xml&apos; to &apos;UserConfig.xml&apos;" description="Rename resource &apos;CustomerConfig.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/com/files/CustomerConfig.xml" name="UserConfig.xml" stamp="1741924926295" updateReferences="true"/>
+</session>

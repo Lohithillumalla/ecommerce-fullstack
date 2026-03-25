@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="D:\teca_65_Advance_Java\my_spring_test\src\main\java\com\test_code\controller\TestController.java"/>
+			<item value="D:\teca_65_Advance_Java\Employee_management_By_Using_Spring_Boot_API\src\main\java\com\Employee_management_By_Using_Spring_Boot_API\repository\EmployeeRepository.java"/>
+			<item value="D:\teca_65_Advance_Java\Annotation_Config\src\main\java\com\App.java"/>
+			<item value="D:\teca_65_Advance_Java\Dependency_Inject_By_Using_Annotation\src\main\java\com\files\studentConfig.xml"/>
+			<item value="D:\teca_65_Advance_Java\Dependency_Injection_By_Using_Constructor\src\test\java\com\files\CarConfig.xml"/>
+			<item value="D:\teca_65_Advance_Java\Dependency_Injection_By_Using_Setters\src\main\java\com\App.java"/>
+			<item value="D:\teca_65_Advance_Java\CreationOfTheBean\pom.xml"/>
+			<item value="D:\teca_65_Advance_Java\CreationOfTheBean\src\main\java\com\model\Employee.java"/>
+			<item value="D:\teca_65_Advance_Java\Employee_management_System"/>
+			<item value="D:\teca_65_Advance_Java\Employee_management_System\src\main\java\com\entity\EmployeeDetails.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.Selenium_Java"/>
+			<item value="com.Springboot_project"/>
+			<item value="com.WalkIn_Updates"/>
+			<item value="com"/>
+			<item value="com.Dependency_Inject_By_Using_Annotation"/>
+			<item value="com.newpro"/>
+			<item value="com.UserManagementSystem"/>
+			<item value="com.Class_Student1_Details"/>
+			<item value="com.AutoMobile_Management_System"/>
+			<item value="com.Student_Details"/>
+			<item value="com.Class_student_Details"/>
+			<item value="com.Class_Student_Details"/>
+			<item value="com.Employee_management_System"/>
+		</list>
+		<list key="groupId">
+			<item value="com"/>
+		</list>
+		<list key="artifactId">
+			<item value="Selenium_Java"/>
+			<item value="Springboot_project"/>
+			<item value="WalkIn_Updates"/>
+			<item value="Student_Management_System"/>
+			<item value="Annotation_Config"/>
+			<item value="Dependency_Inject_By_Using_Annotation"/>
+			<item value="Dependency_Injection_By_Using_Constructor"/>
+			<item value="newpro"/>
+			<item value="Dependency_Injection_By_Using_Setters"/>
+			<item value="Managing_The_Bean"/>
+			<item value="CreationOfTheBean"/>
+			<item value="UserManagementSystem"/>
+			<item value="Class_Student1_Details"/>
+			<item value="AutoMobile_Management_System"/>
+			<item value="Student_Details"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="org.eclipse.m2e.core.ui.internal.dialogs.MavenRepositorySearchDialog">
+		<item key="width" value="480"/>
+		<item key="height" value="667"/>
+		<item key="x" value="720"/>
+		<item key="y" value="66"/>
+	</section>
+</section>

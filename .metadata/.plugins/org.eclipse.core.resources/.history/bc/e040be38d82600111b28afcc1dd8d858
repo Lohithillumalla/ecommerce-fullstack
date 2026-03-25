@@ -1,0 +1,8 @@
+@Autowired
+private UserService userService;
+
+@PostMapping("/register")
+public String register(@RequestBody User user) {
+    userService.registerUser(user);
+    return "User Registered";
+}

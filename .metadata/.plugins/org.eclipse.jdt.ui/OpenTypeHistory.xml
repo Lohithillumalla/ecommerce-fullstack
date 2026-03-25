@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=Class_Student1_Details/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.entity{StudentDetails.java[StudentDetails" modifiers="1" timestamp="1738737044570"/>
+    <typeInfo handle="=Employee_management_System/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.entity{EmployeeDetails.java[EmployeeDetails" modifiers="1" timestamp="1738302716545"/>
+    <typeInfo handle="=UserManagementSystem/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.entity{UserDetails.java[UserDetails" modifiers="1" timestamp="1741407991680"/>
+    <typeInfo handle="=UserManagementSystem/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.entity{AdminDetails.java[AdminDetails" modifiers="1" timestamp="1741234500146"/>
+    <typeInfo handle="=Student_Management_System/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.student.entity{StudentDetails.java[StudentDetails" modifiers="1" timestamp="1743258218520"/>
+    <typeInfo handle="=Student_Management_System/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.student.entity{AdminDetails.java[AdminDetails" modifiers="1" timestamp="1743599787223"/>
+    <typeInfo handle="=My_Springboot_Project/C:\/Users\/lohith\/.m2\/repository\/org\/springframework\/data\/spring-data-jpa\/3.5.2\/spring-data-jpa-3.5.2.jar=/maven.pomderived=/true=/=/maven.groupId=/org.springframework.data=/=/maven.artifactId=/spring-data-jpa=/=/maven.version=/3.5.2=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&lt;org.springframework.data.jpa.repository(JpaRepository.class[JpaRepository" modifiers="1537" timestamp="1753722666641"/>
+    <typeInfo handle="=My_Springboot_Project/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.Employee_management_By_Using_Spring_Boot_API.service{EmployeeService.java[EmployeeService" modifiers="513" timestamp="1765734109318"/>
+</typeInfoHistroy>
